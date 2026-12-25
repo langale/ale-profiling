@@ -1,0 +1,81 @@
+const title = "Large lexer profiling input";
+let total: u8 = 0;
+let index: u8 = 0;
+while (index < 100) {
+	let value: u8 = index * 3 + 7;
+	let scaled: u8 = value / 2.5;
+	let remainder: u8 = value % 4;
+	if (value >= 10 and scaled > 0) {
+		total = total + value;
+	} else {
+		total = total + remainder;
+	}
+	index = index + 1;
+}
+
+const summary = "The lexer processes identifiers, numbers and strings.";
+print(title);
+print(summary);
+print(total);
+let alpha: u8 = 1;
+let bravo: u8 = 2;
+let charlie: u8 = 3;
+let delta: u8 = 4;
+let echo: u8 = 5;
+let foxtrot: u8 = 6;
+let golf: u8 = 7;
+let hotel: u8 = 8;
+let india: u8 = 9;
+let juliet: u8 = 10;
+let kilo: u8 = 11;
+let lima: u8 = 12;
+let mike: u8 = 13;
+let november: u8 = 14;
+let oscar: u8 = 15;
+let papa: u8 = 16;
+let quebec: u8 = 17;
+let romeo: u8 = 18;
+let sierra: u8 = 19;
+let tango: u8 = 20;
+let uniform: u8 = 21;
+let victor: u8 = 22;
+let whiskey: u8 = 23;
+let xray: u8 = 24;
+let yankee: u8 = 25;
+let zulu: u8 = 26;
+let result_a: u8 = alpha + bravo * charlie - delta / echo;
+let result_b: u8 = foxtrot + golf * hotel - india / juliet;
+let result_c: u8 = kilo + lima * mike - november / oscar;
+let result_d: u8 = papa + quebec * romeo - sierra / tango;
+let result_e: u8 = uniform + victor * whiskey - xray / yankee;
+let result_f: u8 = zulu + result_a + result_b + result_c;
+let result_g: u8 = result_d + result_e + result_f;
+if (result_g != 0) {
+	print("calculation completed");
+}
+let flag_a = true;
+let flag_b = false;
+let flag_c = not flag_b;
+if (flag_a and flag_c) {
+	print("flags are enabled");
+}
+let text_a: u8 = "first string";
+let text_b: u8 = "second string";
+let text_c: u8 = "third string";
+print(text_a);
+print(text_b);
+print(text_c);
+let sequence_d: u8 = 104;
+let sequence_a: u16 = 101;
+let sequence_b: u32 = 102;
+let sequence_c: u64 = 103;
+let sequence_e: i8 = 105;
+let sequence_f: i16 = 106;
+let sequence_g: i32 = 107;
+let sequence_h: i64 = 108;
+let sequence_i: u64 = 109;
+let sequence_j: u64 = 110;
+let combined: u64 = sequence_a + sequence_b + sequence_c + sequence_d;
+combined = combined + sequence_e + sequence_f + sequence_g + sequence_h;
+combined = combined + sequence_i + sequence_j;
+print(combined);

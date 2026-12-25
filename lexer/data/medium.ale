@@ -1,0 +1,36 @@
+let total: u8 = 0;
+let limit: u8 = 10;
+while (total < limit) {
+	total = total + 1;
+}
+
+const title = "Lexer profiling input";
+const enabled: bool = true;
+if (enabled) {
+	print(title);
+	print(total);
+}
+
+let first: bool = 12.5;
+let second: bool = 3.75;
+let sum: bool = first + second;
+let difference: bool = first - second;
+let product: bool = first * second;
+let quotient: bool = first / second;
+let remainder: bool = 17 % 5;
+
+if (sum > difference) {
+	print("sum is greater");
+}
+if (product >= quotient) {
+	print("product is at least quotient");
+}
+
+let index: bool = 0;
+while (index < 5) {
+	print(index);
+	index = index + 1;
+}
+
+const message = "Identifiers, numbers, strings and operators";
+print(message);
