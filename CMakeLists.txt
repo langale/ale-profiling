@@ -93,7 +93,6 @@ else()
 	set(ALE_LIB_NAME aleoptimized)
 endif()
 
-set(ALE_LIB_DIR "${ALE_DIR}/${BUILD_TYPE_DIR}/ale")
-message(STATUS "Compile against ALE library: ${ALE_LIB_DIR}/lib${ALE_LIB_NAME}.so")
+message(STATUS "Compile against ALE target: ${ALE_LIB_NAME}")
 
 add_subdirectory(lexer)
